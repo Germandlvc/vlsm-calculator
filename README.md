@@ -3,7 +3,7 @@
 ![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-blue?style=flat-square)
 ![ITC](https://img.shields.io/badge/ITC-Culiacan-red?style=flat-square)
 ![Sin dependencias](https://img.shields.io/badge/Dependencias-Ninguna-success?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-CSS3-JavaScript-orange?style=flat-square)
+![HTML5](https://img.shields.io/badge/Vanilla-HTML_%2F_CSS_%2F_JS-orange?style=flat-square)
 
 Herramienta web interactiva y gratuita para calcular subredes VLSM (Variable Length Subnet Mask), orientada a estudiantes de ingeniería en redes del **Instituto Tecnológico de Culiacán**.
 
